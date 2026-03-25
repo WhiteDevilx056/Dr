@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0056b3;
+  --color-secondary: #28a745;
+  --color-accent: #ffc107;
+  --color-medical-blue: #0056b3;
+  --color-medical-green: #28a745;
+  --color-medical-navy: #1a2b48;
+  --color-medical-bg: #f4f7f9;
+}
+
+@layer base {
+  body {
+    @apply bg-medical-bg text-medical-navy antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.medical-shadow {
+  box-shadow: 0 4px 20px rgba(0, 86, 179, 0.08);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}

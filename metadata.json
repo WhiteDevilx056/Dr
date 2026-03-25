@@ -1,0 +1,7 @@
+{
+  "name": "Dr Pepper Pharmacy - Trusted Local Medical Store",
+  "description": "High-converting pharmacy website for Dr Pepper Medical Store, featuring online medicine ordering, prescription upload, and doctor consultations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
